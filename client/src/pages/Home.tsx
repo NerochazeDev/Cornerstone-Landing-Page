@@ -20,9 +20,9 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/95 to-background/40 z-10" />
           {/* electrician working on panel */}
           <img 
-            src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop" 
-            alt="Professional Electrician"
-            className="w-full h-full object-cover"
+            src="/images/hero-bg.png" 
+            alt="Professional Electrical Solutions"
+            className="w-full h-full object-cover opacity-60"
           />
         </div>
 
@@ -41,8 +41,8 @@ export default function Home() {
                 <span className="text-xs font-bold uppercase tracking-wider">Available for Service</span>
               </div>
               
-              <h1 className="text-5xl md:text-7xl font-bold font-heading leading-[0.95] mb-6">
-                Expert <span className="text-primary">Electrical</span> Solutions
+              <h1 className="text-5xl md:text-8xl font-black font-heading leading-[0.9] mb-6 tracking-tight">
+                Expert <span className="text-primary italic">Electrical</span> Solutions
               </h1>
               
               <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-xl">
@@ -60,9 +60,9 @@ export default function Home() {
               <a href="#contact" className="inline-flex items-center justify-center h-14 px-8 rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg shadow-lg shadow-primary/25 transition-all hover:-translate-y-1">
                 Request Service
               </a>
-              <a href="tel:+234..." className="inline-flex items-center justify-center h-14 px-8 rounded-lg bg-white border-2 border-border hover:border-primary/50 text-foreground font-bold text-lg transition-all hover:-translate-y-1">
+              <a href="tel:07068574490" className="inline-flex items-center justify-center h-14 px-8 rounded-lg bg-white border-2 border-border hover:border-primary/50 text-foreground font-bold text-lg transition-all hover:-translate-y-1">
                 <Phone className="mr-2 w-5 h-5" />
-                Call Now
+                0706 857 4490
               </a>
             </motion.div>
 
@@ -289,7 +289,7 @@ export default function Home() {
                   <div>
                     <h4 className="font-bold text-lg">Call Us</h4>
                     <p className="text-muted-foreground">Available for support</p>
-                    <a href="tel:+2348000000000" className="text-primary font-bold hover:underline">+234 800 000 0000</a>
+                    <a href="tel:07068574490" className="text-primary font-bold hover:underline">0706 857 4490</a>
                   </div>
                 </div>
               </div>

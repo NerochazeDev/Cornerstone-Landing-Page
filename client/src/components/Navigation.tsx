@@ -50,10 +50,15 @@ export function Navigation() {
               {link.name}
             </a>
           ))}
-          <Button className="bg-secondary hover:bg-secondary/90 text-white font-bold shadow-lg shadow-secondary/25">
-            <Phone className="w-4 h-4 mr-2" />
-            Get Quote
-          </Button>
+          <div className="flex items-center gap-4">
+            <a href="tel:07068574490" className="text-sm font-bold text-primary flex items-center gap-2">
+              <Phone className="w-4 h-4" />
+              0706 857 4490
+            </a>
+            <Button asChild className="bg-secondary hover:bg-secondary/90 text-white font-bold shadow-lg shadow-secondary/25">
+              <a href="#contact">Get Quote</a>
+            </Button>
+          </div>
         </nav>
 
         {/* Mobile Nav */}
@@ -75,8 +80,8 @@ export function Navigation() {
                     {link.name}
                   </a>
                 ))}
-                <Button className="w-full bg-secondary text-white font-bold mt-4">
-                  Call Now
+                <Button asChild className="w-full bg-secondary text-white font-bold mt-4">
+                  <a href="tel:07068574490">Call Now</a>
                 </Button>
               </div>
             </SheetContent>
