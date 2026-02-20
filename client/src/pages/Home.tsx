@@ -1,7 +1,7 @@
 import { Navigation } from "@/components/Navigation";
 import { ServiceCard } from "@/components/ServiceCard";
 import { ReviewCard } from "@/components/ReviewCard";
-import { ContactForm } from "@/components/ContactForm";
+import { InstantQuote } from "@/components/InstantQuote";
 import { 
   Zap, Lightbulb, Shield, Sun, Home as HomeIcon, Wrench, 
   MapPin, Clock, CheckCircle2, Phone, Star
@@ -302,7 +302,7 @@ export default function Home() {
             </div>
 
             <div className="lg:col-span-3">
-              <ContactForm />
+              <InstantQuote />
             </div>
           </div>
         </div>
